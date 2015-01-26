@@ -12,4 +12,4 @@ So the steps are:
 
 Now you either debug on mobile or emulator.
 
-In some cases, to test different android versions you will need to use an emulator. Please do NOT use the android SDK one if you can, use [genymotion](http://www.genymotion.com/), it's faster and has lots of images for comercial phones. You will need to install chrome on the mobile, just do some google searchs.
+In some cases, to test different android versions you will need to use an emulator. Please do NOT use the android SDK one if you can, use [genymotion](http://www.genymotion.com/), it's faster and has lots of images for comercial phones. You will need to install chrome on the mobile, just do some google searchs ([example ref. used](http://forum.xda-developers.com/showthread.php?t=2528952)).
