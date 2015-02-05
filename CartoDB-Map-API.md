@@ -122,12 +122,16 @@ This API will be available including only `cartodb.core.js` without support for 
 
 ## Using `into` to load images:
 
+Define the image tags in your HTML:
+
 ```html
 <div id="dashboard">
   <img data-vizjson-url="VIZJSON_URL_0" width="400" height="300" class="thumb" />
   <img data-vizjson-url="VIZJSON_URL_1" width="400" height="300" class="thumb" />
 </div>
 ```
+
+And load the associated `vizjson`:
 
 ```js
 $('#dashboard .thumb').each(function() {
