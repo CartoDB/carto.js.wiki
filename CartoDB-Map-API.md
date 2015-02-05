@@ -120,7 +120,7 @@ Besides including an array of layers, it should include the username so we can b
 
 This API will be available including only `cartodb.core.js` without support for `viz.json`.
 
-# Using `into` to load images:
+## Using `into` to load images:
 
 ```html
 <div id="dashboard">
