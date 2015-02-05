@@ -116,10 +116,6 @@ Image format, ``png`` (default) and ``jpg`` available (jpgs will have a default 
 
 Besides including an array of layers, it should include the username so we can build the right endpoint.
 
-# Misc
-
-This API will be available including only `cartodb.core.js` without support for `viz.json`.
-
 ## Using `into` to load images:
 
 Define the image tags in your HTML:
