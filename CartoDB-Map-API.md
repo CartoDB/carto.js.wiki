@@ -58,7 +58,7 @@ Sets the image size. The default image size is `320x240`.
 
 ## Image.center(latlng)
 
-Set the center for the preview. If a `vizjson` URL is used and `center` is not set, the one in the `vizjson` will be used.
+Set the center for the preview. If a `vizjson` URL is used and `center` is not set, the bounding box in the `vizjson` will be used instead.
 
 ## Image.zoom(zoom)
 
