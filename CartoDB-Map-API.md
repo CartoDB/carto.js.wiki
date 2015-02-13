@@ -134,3 +134,21 @@ $('#dashboard .thumb').each(function() {
   new cartodb.Image($(this).data('vizjson-url')).into(this);
 })
 ```
+
+## basemap
+
+```js
+cartodb.Image(vizjson_url, { basemap: basemap }).size(400, 300).getUrl(function(err, url) {
+    console.log(url);
+});
+```
+
+## https
+
+By default, we use the protocol specified in the `vizjson_url`. If you use a relative URL and need to use a secure protocol, you can force it using the `https`. 
+
+```js
+cartodb.Image(vizjson_url, { https: true }).size(400, 300).getUrl(function(err, url) {
+    console.log(url);
+});
+```
