@@ -135,20 +135,22 @@ $('#dashboard .thumb').each(function() {
 })
 ```
 
-## basemap
+## Basemap
+
+It's possible to use a different basemap with the ``basemap`` param.
 
 ```js
 cartodb.Image(vizjson_url, { basemap: basemap }).size(400, 300).getUrl(function(err, url) {
-    console.log(url);
+  // url
 });
 ```
 
-## https
+## HTTPS
 
 By default, we use the protocol specified in the `vizjson_url`. If you use a relative URL and need to use a secure protocol, you can force it using the `https`. 
 
 ```js
 cartodb.Image(vizjson_url, { https: true }).size(400, 300).getUrl(function(err, url) {
-    console.log(url);
+  // url
 });
 ```
