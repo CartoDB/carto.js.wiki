@@ -154,3 +154,14 @@ cartodb.Image(vizjson_url, { https: true }).size(400, 300).getUrl(function(err, 
   // url
 });
 ```
+
+
+## NO_CDN
+
+By default, we use a CDN to serve the images. It's possible to disable setting the option 'no_cdn' to `true`.
+
+```js
+cartodb.Image(vizjson_url, { no_cdn: true }).size(400, 300).getUrl(function(err, url) {
+  // url
+});
+```
