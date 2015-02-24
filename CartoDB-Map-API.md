@@ -135,7 +135,9 @@ $('#dashboard .thumb').each(function() {
 })
 ```
 
-## Basemap
+## Options
+
+#### Basemap
 
 It's possible to use a different basemap with the ``basemap`` param.
 
@@ -145,7 +147,7 @@ cartodb.Image(vizjson_url, { basemap: basemap }).size(400, 300).getUrl(function(
 });
 ```
 
-## HTTPS
+#### HTTPS
 
 By default, we use the protocol specified in the `vizjson_url`. If you use a relative URL and need to use a secure protocol, you can force it using the `https`. 
 
@@ -155,13 +157,23 @@ cartodb.Image(vizjson_url, { https: true }).size(400, 300).getUrl(function(err, 
 });
 ```
 
-
-## NO_CDN
+#### NO_CDN
 
 By default, we use a CDN to serve the images. It's possible to disable setting the option 'no_cdn' to `true`.
 
 ```js
 cartodb.Image(vizjson_url, { no_cdn: true }).size(400, 300).getUrl(function(err, url) {
+  // url
+});
+```
+
+
+#### OVERRIDE_BBOX
+
+By default, we use the bounding box of the visualization to center the map. It's possible to use the center instead setting the option 'override_bbox' to `true`.
+
+```js
+cartodb.Image(vizjson_url, { override_bbox: true }).size(400, 300).getUrl(function(err, url) {
   // url
 });
 ```
