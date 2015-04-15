@@ -147,16 +147,6 @@ cartodb.Image(vizjson_url, { basemap: basemap }).size(400, 300).getUrl(function(
 });
 ```
 
-#### HTTPS
-
-By default, we use the protocol specified in the `vizjson_url`. If you use a relative URL and need to use a secure protocol, you can force it using the `https`. 
-
-```js
-cartodb.Image(vizjson_url, { https: true }).size(400, 300).getUrl(function(err, url) {
-  // url
-});
-```
-
 #### NO_CDN
 
 By default, we use a CDN to serve the images. It's possible to disable setting the option 'no_cdn' to `true`.
