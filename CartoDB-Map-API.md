@@ -17,7 +17,7 @@ cartodb.Image(vizjson_url)
 This will generate a ``<img>`` tag like:
 
 ```js
-<img src="http://user.cartodb.com/api/v1/maps/....../whatever.png"></img>
+<img src="http://user.cartodb.com/api/v1/maps/....../whatever.png" />
 ```
 
 You can even specify the class name and/or the id the resulting image will have, or even put an animated gif to show while the image is loading!
@@ -28,7 +28,7 @@ cartodb.Image(vizjson_url)
   .size(600, 400)
   .center([-3.4, 44.2])
   .zoom(10)
-  .write({ class: "thumb", id: "AwesomeMap", src: "spinner.gif" });
+  .write({ class: "thumb", id: "AwesomeMap", src: "spinner.png" });
 <script>
 ```
 
