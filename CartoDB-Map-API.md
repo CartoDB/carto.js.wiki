@@ -6,7 +6,7 @@ Say you want to include a preview of a map in your cool cartography blog. You'd 
 
 ```js
 <script>
-cartodb.Image(vizjson_url)
+cartodb.Image(vizjson_url, {override_bbox: true})
   .size(600, 400)
   .center([-3.4, 44.2])
   .zoom(10)
@@ -17,14 +17,14 @@ cartodb.Image(vizjson_url)
 This will generate a ``<img>`` tag like:
 
 ```js
-<img src="http://user.cartodb.com/api/v1/maps/....../whatever.png" />
+<img src="http://user.cartodb.com/api/v1/maps/....../whatever.png">
 ```
 
 You can even specify the class name and/or the id the resulting image will have, or even put an animated gif to show while the image is loading!
 
 ```js
 <script>
-cartodb.Image(vizjson_url)
+cartodb.Image(vizjson_url, {override_bbox: true})
   .size(600, 400)
   .center([-3.4, 44.2])
   .zoom(10)
@@ -84,7 +84,7 @@ Adds an ``img`` tag in the same place script is executed. It's possible to speci
 
 ```js
 <script>
-cartodb.Image(vizjson_url)
+cartodb.Image(vizjson_url, {override_bbox: true})
   .size(600, 400)
   .center([-3.4, 44.2])
   .zoom(10)
@@ -96,7 +96,7 @@ You can also indicate the URL of an image that will be loaded while the image is
 
 ```js
 <script>
-cartodb.Image(vizjson_url)
+cartodb.Image(vizjson_url, {override_bbox: true})
   .size(600, 400)
   .center([-3.4, 44.2])
   .zoom(10)
@@ -163,7 +163,7 @@ cartodb.Image(vizjson_url, { no_cdn: true }).size(400, 300).getUrl(function(err,
 By default, we use the bounding box of the visualization to center the map. It's possible to use the center instead setting the option 'override_bbox' to `true`.
 
 ```js
-cartodb.Image(vizjson_url, { override_bbox: true }).size(400, 300).getUrl(function(err, url) {
+cartodb.Image(vizjson_url, { override_bbox: true }).center([0,0]).zoom(4).size(400, 300).getUrl(function(err, url) {
   // url
 });
 ```
