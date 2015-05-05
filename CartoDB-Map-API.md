@@ -11,7 +11,7 @@ cartodb.Image(vizjson_url)
   .center([-3.4, 44.2])
   .zoom(10)
   .write();
-<script>
+</script>
 ```
 
 This will generate a ``<img>`` tag like:
