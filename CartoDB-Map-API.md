@@ -28,7 +28,7 @@ cartodb.Image(vizjson_url)
   .size(600, 400)
   .center([-3.4, 44.2])
   .zoom(10)
-  .write({ class: "thumb", id: "AwesomeMap", src: "spinner.png" });
+  .write({ class: "thumb", id: "AwesomeMap", src: "spinner.gif" });
 <script>
 ```
 
