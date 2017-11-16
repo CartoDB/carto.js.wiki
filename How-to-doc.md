@@ -116,3 +116,10 @@ var MyModel = Backbone.Model.extend(
   }
 );
 ```
+
+## Misc
+
+### Punctuation marks
+
+- `Don`t use` final period in @param @returns
+- `use` final period in global descriptions and long paragraphs.
